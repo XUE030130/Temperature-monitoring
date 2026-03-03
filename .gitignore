@@ -1,0 +1,16 @@
+# macOS metadata files
+.DS_Store
+._*
+
+# Image files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.svg
+*.ico
+*.tif
+*.tiff
+*.heic
