@@ -1,0 +1,21 @@
+{
+  "monitor_index": 2,
+  "interval_seconds": 60.0,
+  "excel_path": "temperature_log.xlsx",
+  "sheet_name": "log",
+  "tesseract_cmd": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+  "rois": {
+    "temp_1": [
+      897,
+      232,
+      36,
+      22
+    ],
+    "temp_2": [
+      1464,
+      181,
+      119,
+      78
+    ]
+  }
+}

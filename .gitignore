@@ -1,20 +1,17 @@
-# macOS metadata files
-.DS_Store
-._*
-
-# Python cache files
+.venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-# Image files
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.webp
-*.svg
-*.ico
-*.tif
-*.tiff
-*.heic
+# Local test/debug artifacts
+debug_crops/
+debug_results.txt
+test_output.txt
+test_results.txt
+nums/
+S__*.jpg
+messageImage_*.jpg
+
+# Logs/exports
+temperature_log*.xlsx
